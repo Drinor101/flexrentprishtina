@@ -92,8 +92,8 @@ function LocationSection() {
                 </span>
                 <div>
                   <h3 className={labelClass}>{t.location.phone}</h3>
-                  <a href="tel:+38345343430" className={`${linkClass} tabular-nums`}>
-                    +383 45 343 430
+                  <a href="tel:+38344975336" className={`${linkClass} tabular-nums`}>
+                    +383 44 975 336
                   </a>
                   <a href="tel:+41799329445" className={`${linkClass} tabular-nums`}>
                     +41 79 932 94 45

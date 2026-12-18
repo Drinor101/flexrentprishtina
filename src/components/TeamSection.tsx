@@ -6,7 +6,7 @@ const TEAM_EMAIL = 'info@flexrentprishtina.com';
 
 const members = [
   { name: 'Behar Abdullahu', initials: 'BA', phone: '+41 79 932 94 45', tel: '+41799329445' },
-  { name: 'Donat Breznica', initials: 'DB', phone: '+383 45 343 430', tel: '+38345343430' },
+  { name: 'Fidal Abdullahu', initials: 'FA', phone: '+383 44 975 336', tel: '+38344975336' },
 ];
 
 function TeamSection() {

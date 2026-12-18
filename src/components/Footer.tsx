@@ -63,9 +63,9 @@ function Footer() {
             <h4 className="font-display text-xl font-semibold mb-6 text-gold-light">{t.location.phone}</h4>
             <ul className="space-y-4">
               <li>
-                <a href="tel:+38345343430" className="text-bone/70 hover:text-gold-light transition-colors duration-300 text-base sm:text-lg flex items-start gap-3 group font-light">
+                <a href="tel:+38344975336" className="text-bone/70 hover:text-gold-light transition-colors duration-300 text-base sm:text-lg flex items-start gap-3 group font-light">
                   <Phone className="w-5 h-5 mt-1 flex-shrink-0 text-gold" />
-                  <span>+383 45 343 430</span>
+                  <span>+383 44 975 336</span>
                 </a>
               </li>
               <li>
